@@ -122,3 +122,6 @@ eksctl create nodegroup \
 --nodes-min 1 \
 --nodes-max 4
 ```
+
+É  muito importante lembrar de deletar o nodegroup antes de deletar o cluster. Caso contrário, o modelo de execução do cluster continuará ativo consumindo recursos.
+ 
